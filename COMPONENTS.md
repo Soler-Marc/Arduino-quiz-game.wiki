@@ -10,4 +10,4 @@
 
 5. [Cable](https://drive.google.com/file/d/17-AKB3dChpqTcGEZq3yQGGCnppeIriRG/view?usp=sharing)
 
-6.[Arduino](https://drive.google.com/file/d/1_hKCFHLN07KsyejuEwcSdYWTijP6BNVv/view?usp=sharing)
+6. [Arduino](https://drive.google.com/file/d/1_hKCFHLN07KsyejuEwcSdYWTijP6BNVv/view?usp=sharing)
