@@ -1,5 +1,5 @@
 **FINAL REFLECTION**
 ***
 
-En este proyecto se nos dijo que usáramos arduino para crear un juego donde tenemos que codificar la parte interna y la parte del mecanismo como LEDS y botones, la parte difícil era el código porque no estamos acostumbrados a codificar algo que tiene que hacer alguna acción. En la pantalla y en una parte externa. Fue muy difícil solucionarlo, pero también fue muy gratificante cuando funciona cómo lo quieres hacer.
-Este proyecto fue muy útil para hacernos pensar cómo resolver un problema y hacerlo funcionar en base a su arduo trabajo.
+On that project we were told to use arduino to create a game were we have to code the internal part and the mechanism part like LEDS and buttons, the difficult part was the code because we are not used to code something that has to make some action in the screen and in a external part. It was very difficult to solution that but also very gratifying when it works how you want to do it.
+This project it was very useful to make us think how to resolve a problem and make it works in base of your hard work. 
